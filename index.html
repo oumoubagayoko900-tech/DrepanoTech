@@ -1,152 +1,366 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DrepanoTech : comprendre et sensibiliser sur la drépanocytose.">
     <title>DrepanoTech</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<nav class="navbar">
-  <a href="index.html" class="logo">
-    <img src="img/drepanotech.png" alt="DrepanoTech">
-  </a>
-  <ul class="nav-links">
-    <li><a href="#">Accueil</a></li>
-    <li><a href="#">À propos</a></li>
-    <li><a href="#">Types d'hémoglobine</a></li>
-    <li><a href="#">Sensibilisation</a></li>
-    <li><a href="#">Ressources</a></li>
-    <li><a href="#">FAQ</a></li>
-</ul>
-</nav>
-<section class="hero">
 
-    <p class="hero-name">DrepanoTech</p>
 
-    <div class="hero-content">
+    <nav class="navbar">
 
-        <div class="hero-text">
+        <a href="#accueil" class="logo">
+            <img src="img/drepanotech.png" alt="Logo DrepanoTech">
+        </a>
 
-            <div class="language-block">
-                
-                <h2>
-                    Sensibilisation & éducation sur la drépanocytose
-                </h2>
+        <ul class="nav-links">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#apropos">À propos</a></li>
+            <li><a href="#hemoglobine">Types d'hémoglobine</a></li>
+            <li><a href="#sensibilisation">Sensibilisation</a></li>
+            <li><a href="#ressources">Ressources</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#transmission">Transmission génétique</a></li>
+        </ul>
 
-                <p class="hero-slogan">
-                    Comprendre. Sensibiliser. Agir.
-                </p>
+    </nav>
+
+
+
+    <section class="hero" id="accueil">
+
+        <p class="hero-name">DrepanoTech</p>
+
+        <div class="hero-content">
+
+            <div class="hero-text">
+
+                <div class="language-block">
+
+                    <h2>
+                        Sensibilisation & éducation sur la drépanocytose
+                    </h2>
+
+                    <p class="hero-slogan">
+                        Comprendre. Sensibiliser. Agir.
+                    </p>
+
+                </div>
+
+                <button class="hero-button" type="button">
+                    Découvrir DrepanoTech
+                </button>
+
             </div>
 
+            <div class="hero-image">
 
-            <button class="hero-button">
-                Decouvrir DrepanoTech
+                <img
+                    src="img/globule rouge.png"
+                    alt="Illustration de globules rouges représentant la drépanocytose"
+                >
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="about" id="apropos">
+
+        <h2>À propos de DrepanoTech</h2>
+
+        <p>
+            DrepanoTech est une initiative personnelle née d'une ambition claire :
+            mettre le numérique au service de la sensibilisation et de l'éducation
+            sur la drépanocytose en Afrique et dans le monde.
+        </p>
+
+        <p>
+            La drépanocytose est une maladie génétique majeure en Afrique subsaharienne.
+            Selon l'Organisation mondiale de la Santé, cette région représente une
+            part importante des cas mondiaux et la maladie demeure un problème de
+            santé publique.
+        </p>
+
+        <p>
+            Pourtant, l'accès à une information claire et compréhensible sur la maladie,
+            les différents profils d'hémoglobine et les examens permettant de les
+            identifier reste un enjeu important.
+        </p>
+
+        <p>
+            En tant que Malienne, je suis particulièrement sensible à cette réalité.
+            C'est cette volonté de rendre l'information plus accessible qui m'a poussée
+            à créer DrepanoTech. Le projet a d'abord commencé comme une communauté de
+            sensibilisation sur Facebook et évolue aujourd'hui vers une plateforme
+            web éducative.
+        </p>
+
+        <h3>🎯 Les trois piliers de DrepanoTech</h3>
+
+        <div class="pillars">
+
+            <article class="pillar-card">
+                <span>🧬</span>
+                <h4>Comprendre</h4>
+                <p>
+                    Rendre les notions liées à la drépanocytose, à l'hémoglobine et
+                    aux différents profils génétiques plus simples et accessibles.
+                </p>
+            </article>
+
+            <article class="pillar-card">
+                <span>💡</span>
+                <h4>Sensibiliser</h4>
+                <p>
+                    Contribuer à mieux faire connaître la maladie et à encourager
+                    des conversations plus ouvertes autour de la drépanocytose.
+                </p>
+            </article>
+
+            <article class="pillar-card">
+                <span>🌍</span>
+                <h4>Informer</h4>
+                <p>
+                    Centraliser des ressources éducatives fiables et accessibles
+                    afin d'aider les familles, les jeunes et les citoyens à mieux
+                    s'informer.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="video" id="video">
+
+        <h2>Découvrez DrepanoTech</h2>
+
+        <p>Une initiative pour mieux comprendre et parler de la drépanocytose.</p>
+
+        <video controls>
+            <source src="video/video drepanotech.mp4" type="video/mp4">
+            Votre navigateur ne supporte pas la lecture de cette vidéo.
+        </video>
+
+    </section>
+
+
+
+    <section class="hemoglobin" id="hemoglobine">
+
+        <h2>Types d'hémoglobine</h2>
+
+        <p>
+            Découvrez les différents profils d'hémoglobine et comprenez
+            leur lien avec la drépanocytose.
+        </p>
+
+        <div class="hemoglobin-types">
+
+            <button type="button" aria-pressed="false">AA</button>
+            <button type="button" aria-pressed="false">AS</button>
+            <button type="button" aria-pressed="false">AC</button>
+            <button type="button" aria-pressed="false">SS</button>
+            <button type="button" aria-pressed="false">SC</button>
+
+        </div>
+
+        <div class="hemoglobin-info" aria-live="polite">
+
+            <h3>Choisissez un type d'hémoglobine</h3>
+
+            <p>
+                Cliquez sur AA, AS, AC, SS ou SC pour découvrir les explications.
+            </p>
+
+        </div>
+
+        <p class="medical-note">
+            Ces informations sont éducatives et ne remplacent pas un examen
+            biologique ni l'avis d'un professionnel de santé.
+        </p>
+
+    </section>
+
+
+
+    <section class="awareness" id="sensibilisation">
+
+        <h2>Sensibilisation</h2>
+
+        <p>
+            Découvrez prochainement des contenus de sensibilisation,
+            des conseils de prévention et des informations pour mieux
+            comprendre la drépanocytose.
+        </p>
+
+        <div class="awareness-content">
+
+            <div class="awareness-icon">❤️</div>
+
+            <h3>La connaissance est une force</h3>
+
+            <p>
+                S'informer sur la drépanocytose est une première étape
+                pour mieux comprendre la maladie et accompagner les personnes concernées.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="resources" id="ressources">
+
+        <h2>Ressources éducatives</h2>
+
+        <p>
+            Cette section accueillera des documents, des supports éducatifs
+            et des ressources fiables sur la drépanocytose.
+        </p>
+
+        <div class="resource-card">
+
+            <span>📚</span>
+
+            <h3>Apprendre et comprendre</h3>
+
+            <p>
+                Des ressources éducatives seront bientôt disponibles
+                pour approfondir vos connaissances.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="faq" id="faq">
+
+        <h2>Questions fréquentes</h2>
+
+        <p>
+            Les réponses aux questions les plus fréquentes sur la
+            drépanocytose seront bientôt disponibles ici.
+        </p>
+
+        <div class="faq-card">
+
+            <h3>Pourquoi est-il important de connaître son profil d'hémoglobine ?</h3>
+
+            <p>
+                Connaître son profil permet de mieux comprendre son statut
+                et, si nécessaire, de bénéficier d'informations et d'un
+                accompagnement médical adaptés.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="punnett" id="transmission">
+
+        <h2>Comprendre la transmission génétique</h2>
+
+        <p>
+            Découvrez comment les profils d'hémoglobine des parents
+            peuvent influencer les combinaisons génétiques possibles
+            chez leurs enfants.
+        </p>
+
+        <div class="punnett-form">
+
+            <div>
+                <label for="parent1">Profil du parent 1</label>
+
+                <select id="parent1">
+                    <option value="AA">AA</option>
+                    <option value="AS" selected>AS</option>
+                    <option value="AC">AC</option>
+                    <option value="SS">SS</option>
+                    <option value="SC">SC</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="parent2">Profil du parent 2</label>
+
+                <select id="parent2">
+                    <option value="AA">AA</option>
+                    <option value="AS" selected>AS</option>
+                    <option value="AC">AC</option>
+                    <option value="SS">SS</option>
+                    <option value="SC">SC</option>
+                </select>
+            </div>
+
+            <button type="button" id="calculatePunnett">
+                Calculer les possibilités
             </button>
 
         </div>
 
+        <div class="punnett-results">
 
-        <div class="hero-image">
-            <img 
-                src="img/globule rouge.png" 
-                alt="Illustration de globules rouges représentant la drépanocytose"
-            >
+            <h3>Résultats possibles</h3>
+
+            <div class="punnett-grid">
+
+                <div id="result1">?</div>
+                <div id="result2">?</div>
+                <div id="result3">?</div>
+                <div id="result4">?</div>
+
+            </div>
+
+            <div id="punnettSummary" aria-live="polite">
+                Choisissez les profils des deux parents pour commencer.
+            </div>
+
         </div>
 
-    </div>
-
-</section>
-<section class="about">
-
-    <h2>À propos de DrepanoTech</h2>
-
-    <p>
-        DrepanoTech est une initiative personnelle née d'une ambition claire :
-        mettre le numérique au service de la sensibilisation et de l'éducation
-        sur la drépanocytose en Afrique et dans le monde.
-    </p>
-
-    <p>
-        La drépanocytose est une maladie génétique majeure en Afrique subsaharienne.
-        Selon l'Organisation mondiale de la Santé, cette région représente près de
-        80 % des cas mondiaux et la maladie demeure un important problème de santé publique.
-    </p>
-
-    <p>
-        Pourtant, l'accès à une information claire et compréhensible sur la maladie,
-        les différents statuts de l'hémoglobine et les examens permettant de les identifier
-        reste un enjeu important.
-    </p>
-
-    <p>
-        En tant que Malienne, je suis particulièrement sensible à cette réalité.
-        C'est cette volonté de rendre l'information plus accessible qui m'a poussée
-        à créer DrepanoTech. Le projet a d'abord commencé comme une communauté de
-        sensibilisation sur Facebook et évolue aujourd'hui vers une plateforme web éducative.
-    </p>
-
-    <h3>🎯 Les trois piliers de DrepanoTech</h3>
-
-    <p>
-        🧬 <strong>Comprendre</strong><br>
-        Rendre les notions liées à la drépanocytose, à l'hémoglobine et aux différents
-        statuts génétiques plus simples et accessibles.
-    </p>
-
-    <p>
-        💡 <strong>Sensibiliser</strong><br>
-        Contribuer à mieux faire connaître la maladie et à encourager des conversations
-        plus ouvertes autour de la drépanocytose.
-    </p>
-
-    <p>
-        🌍 <strong>Informer</strong><br>
-        Centraliser des ressources éducatives fiables et accessibles afin d'aider les
-        familles, les jeunes et les citoyens à mieux s'informer.
-    </p>
-
-</section>
-
-<section class="video">
-
-    <h2>Découvrez DrepanoTech</h2>
-
-    <video controls>
-        <source src="video/video drepanotech.mp4" type="video/mp4">
-        Votre navigateur ne supporte pas la lecture de cette vidéo.
-    </video>
-</section>
-<section class="hemoglobin">
-
-    <h2>Types d'hémoglobine</h2>
-
-    <p>
-        Découvrez les différents types d'hémoglobine et comprenez
-        leur lien avec la drépanocytose.
-    </p>
-
-    <div class="hemoglobin-types">
-
-        <button>AA</button>
-        <button>AS</button>
-        <button>AC</button>
-        <button>SS</button>
-        <button>SC</button>
-
-    </div>
-
-    <div class="hemoglobin-types">
-
-        <h3>Choisissez un type d'hémoglobine</h3>
-
-        <p>
-            Les informations apparaîtront ici.
+        <p class="medical-note">
+            Cet outil présente des probabilités génétiques simplifiées.
+            Il ne prédit pas le résultat d'une grossesse et ne remplace
+            pas un conseil génétique ou une consultation médicale.
         </p>
 
-    </div>
+    </section>
 
-</section>
-<script src="script.js"></script>
+
+
+    <footer class="footer">
+
+        <h3>DrepanoTech</h3>
+
+        <p>Comprendre. Sensibiliser. Agir.</p>
+
+        <p>Une initiative numérique d'éducation sur la drépanocytose.</p>
+
+        <p class="copyright">
+            © 2026 DrepanoTech - Tous droits réservés.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
 </body>
 </html>
